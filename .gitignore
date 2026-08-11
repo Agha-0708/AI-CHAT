@@ -1,0 +1,15 @@
+# Node (Frontend)
+node_modules/
+dist/
+npm-debug.log*
+.env
+
+# Golang (Backend)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+backend/main
